@@ -1,0 +1,42 @@
+#container-countdown, #btn {
+    display: flex;
+    justify-content: center;
+}
+    
+#countdown {
+    background: linear-gradient(to right, rgb(171, 190, 167), rgb(63, 69, 63));
+    font-family: "Meddon", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 40px;
+    padding: 30px;
+    margin-top: 100px;
+    border: none;
+    border-radius: 15px;
+}
+#start {
+    margin: 30px;
+    background: linear-gradient(to right, rgb(171, 190, 167), rgb(63, 69, 63));
+    font-family: "Meddon", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+}
+#myVideo {
+    position:fixed;
+    top:0;
+    right:0;
+    width: 100%;
+    z-index: -10;
+}
+@media all and (max-width: 800px) {
+    #myVideo {
+        top: 400px;
+        position: absolute;
+        width: 100%;
+        }
+        
+}
